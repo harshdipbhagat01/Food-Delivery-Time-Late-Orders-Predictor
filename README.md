@@ -1,7 +1,3 @@
-# CODEROAD_WEBHOOK_TOKEN
-Here I can made the repository and i will create get that the program with it so i will create this repository
-
-
 # Think Like Zomato: Food Delivery Time & Late Orders Predictor
 
 This workshop project builds a complete, dual-model delivery estimation engine that predicts both numerical delivery times (Regression) and the probability of an order arriving late (Classification).
